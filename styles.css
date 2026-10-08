@@ -22,7 +22,7 @@ body {
 }
 
 /*
-* Whatever is more specific
+* The more specific elements apply to the contents
 */
 body > main {
     display: flex;
