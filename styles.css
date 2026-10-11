@@ -21,6 +21,26 @@ body {
     align-items: center;
 }
 
+.about_ideas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 10px 10px 10px;
+}
+
+.about_ideas > div {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.about_info1 > * {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
 /*
 * The more specific elements apply to the contents
 */
