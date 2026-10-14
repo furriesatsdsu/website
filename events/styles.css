@@ -1,5 +1,5 @@
 header {
-    display: flex;
+    display: inline-flex;
     text-align: center;
     justify-content: center;
     flex-direction: column;
@@ -11,4 +11,15 @@ body {
     justify-content: center;
     align-items: center;
     padding: 10px;
+}
+
+.date_grid{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+
+}
+
+.date_grid > p {
+    padding-right: 10px;
+    padding-left: 10px;
 }

@@ -15,7 +15,7 @@ header > .Nav {
 * 3. Footer
 */
 body {
-    display: grid;
+    display: inline-flex;
     grid-template-rows: auto 1fr auto;
     justify-content: center;
     align-items: center;
