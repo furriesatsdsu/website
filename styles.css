@@ -15,11 +15,13 @@ header > .Nav {
 * 3. Footer
 */
 body {
-    display: inline-flex;
+    display: grid;
     grid-template-rows: auto 1fr auto;
     justify-content: center;
     align-items: center;
     padding: 10px;
+    background: black;
+    color: white;
 }
 
 .about_ideas {
