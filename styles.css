@@ -2,6 +2,8 @@ header {
     display: flex;
     text-align: center;
     justify-content: center;
+    background: black;
+    border-radius: 20px;
 }
 
 header > .Nav {
@@ -20,7 +22,7 @@ body {
     justify-content: center;
     align-items: center;
     padding: 10px;
-    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(169, 87, 199, 1) 50%, rgba(237, 83, 83, 1) 100%);
+    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(80,80,80, 1) 50%, rgba(237, 83, 83, 1) 100%);
     color: white;
     font-family:Georgia, 'Times New Roman', Times, serif
 }
@@ -68,6 +70,13 @@ image {
     height: auto;
 }
 
+img {
+    background-color: black;
+    color: white;
+    border-radius: 100%;
+    padding: 10px;
+}
+
 a {
     background-color: black;
     padding: 10px;
@@ -79,6 +88,13 @@ a {
 p {
     text-align: center;
     font-size: 1.5rem;
+}
+
+svg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
 }
 
 h2, h3 {
