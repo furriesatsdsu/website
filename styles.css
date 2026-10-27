@@ -22,9 +22,9 @@ body {
     justify-content: center;
     align-items: center;
     padding: 10px;
-    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(80,80,80, 1) 50%, rgba(237, 83, 83, 1) 100%);
+    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(169, 87, 199, 1) 50%, rgba(237, 83, 83, 1) 100%);
     color: white;
-    font-family:Georgia, 'Times New Roman', Times, serif
+    font-family:Georgia, 'Times New Roman', Times, serif;
 }
 
 .about_ideas {
@@ -80,9 +80,11 @@ img {
 a {
     background-color: black;
     padding: 10px;
+    margin: 10px;
     border-radius: 5px;
     color: white;
     text-decoration: none;
+    transform: translateX(-50%);
 }
 
 p {
@@ -95,6 +97,7 @@ svg {
     justify-content: center;
     align-items: center;
     color: white;
+    transform: translateX(-2rem);
 }
 
 h2, h3 {
