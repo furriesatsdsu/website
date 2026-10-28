@@ -4,7 +4,8 @@ header {
     justify-content: center;
     background: black;
     border-radius: 20px;
-    padding: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 h3 {
@@ -12,19 +13,27 @@ h3 {
     text-align: center;
     color: white;
 }
+ 
+.Nav {
+    padding-right: 20px;
+    padding-left: 21px;
+}
 
-.about_ideas > div {
-    padding-left: 10px;
-    padding-right: 10px;
+.rat-icon {
+    padding-right: 15px;
+    margin-right: 5px;
+    transform: translateX(11%);
 }
 
 body {
     display: grid;
     grid-template-rows: auto 1fr auto;
+    grid-template-columns: 1fr;
     justify-content: center;
     align-items: center;
     padding: 10px;
     background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(169, 87, 199, 1) 50%, rgba(237, 83, 83, 1) 100%);
+    width: 1fr;
     color: white;
     font-family:Georgia, 'Times New Roman', Times, serif
 }
@@ -42,13 +51,7 @@ a {
     text-decoration: none;
 }
 
-.date_grid{
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-
-}
-
-.date_grid > p {
-    padding-right: 10px;
-    padding-left: 10px;
+p {
+    text-align: center;
+    font-size: 1.5rem;
 }

@@ -103,3 +103,22 @@ svg {
 h2, h3 {
     font-size: 1.5rem
 }
+
+@media (max-width: 768px) {
+    .about_ideas {
+        grid-template-columns: 75%;
+        
+    }
+
+    .about_ideas > .pics {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .about_ideas > div > img {
+        
+        width: 80%;
+        height: auto;
+    }
+}
