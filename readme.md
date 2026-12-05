@@ -1,5 +1,5 @@
 # Status for Project
-On hiatus for the rest of the semester
+Projected to complete by the end of 2026 or the starting semester of Spring 2027.
 
 # Info
 In the case this is public, this is more geared for the contributors of the website. This is useless information unless you want to learn about how to design a website.
