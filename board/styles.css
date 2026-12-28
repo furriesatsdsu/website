@@ -74,3 +74,17 @@ h3 {
     text-align:center
 
 }
+
+.pfp {
+    border-radius: 50%;
+    width: 150px;  
+    height: 150px;
+}
+
+.bylaws-link {
+    color: white;
+    text-decoration: underline;
+    background-color: rgba(0, 0, 0, 1);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
