@@ -55,6 +55,7 @@ h3 {
 .board-directors {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    margin: 1rem;
 }
 
 .board-members > div {
@@ -63,7 +64,11 @@ h3 {
     align-items: center;
     justify-content: center;
     padding: 12.5%;
-    font-size: 1.5rem;
+}
+
+.descriptor {
+    font-size: 1.25rem;
+    margin: 0.5rem;
 }
 
 .info {
@@ -71,8 +76,13 @@ h3 {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    text-align:center
+    text-align:center;
+    font-size: 2rem;
+    margin: 1rem;
+}
 
+.info img {
+    margin: 1rem;
 }
 
 .pfp {
@@ -87,4 +97,15 @@ h3 {
     background-color: rgba(0, 0, 0, 1);
     border-radius: 10px;
     padding: 10px 20px;
+}
+
+@media (max-width: 768px) {
+    .board-directors{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bylaws-link {
+        font-size: 1rem;
+    }
 }
