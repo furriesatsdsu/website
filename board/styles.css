@@ -52,7 +52,7 @@ h3 {
 
 }
 
-.board-members {
+.board-directors {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
 }
