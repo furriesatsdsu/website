@@ -22,9 +22,9 @@ body {
     justify-content: center;
     align-items: center;
     padding: 10px;
-    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(169, 87, 199, 1) 50%, rgba(237, 83, 83, 1) 100%);
+    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(237, 83, 83, 1) 100%);
     color: white;
-    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-family: Georgia;
 }
 
 .about_ideas {
@@ -48,7 +48,7 @@ body {
 
 .socials {
     display: grid;
-    grid-template-columns: repeat(2, 1.5rem);
+    grid-template-columns: repeat(2, 1rem);
     gap: 10px;
 }
 

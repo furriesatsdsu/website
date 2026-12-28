@@ -21,7 +21,7 @@ body {
     justify-content: center;
     align-items: center;
     padding: 10px;
-    background: linear-gradient(90deg,rgba(155, 42, 42, 1) 0%, rgba(169, 87, 199, 1) 50%, rgba(237, 83, 83, 1) 100%);
+    background: linear-gradient(90deg,rgba(155, 42, 42, 1), rgba(237, 83, 83, 1) 100%);
     width: 1fr;
     color: white;
     font-family:Georgia, 'Times New Roman', Times, serif
@@ -52,9 +52,10 @@ h3 {
 
 }
 
-.board-members {
+.board-directors {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    margin: 1rem;
 }
 
 .board-members > div {
@@ -63,7 +64,11 @@ h3 {
     align-items: center;
     justify-content: center;
     padding: 12.5%;
-    font-size: 1.5rem;
+}
+
+.descriptor {
+    font-size: 1.25rem;
+    margin: 0.5rem;
 }
 
 .info {
@@ -71,6 +76,36 @@ h3 {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    text-align:center
+    text-align:center;
+    font-size: 2rem;
+    margin: 1rem;
+}
 
+.info img {
+    margin: 1rem;
+}
+
+.pfp {
+    border-radius: 50%;
+    width: 150px;  
+    height: 150px;
+}
+
+.bylaws-link {
+    color: white;
+    text-decoration: underline;
+    background-color: rgba(0, 0, 0, 1);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+@media (max-width: 768px) {
+    .board-directors{
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bylaws-link {
+        font-size: 1rem;
+    }
 }
